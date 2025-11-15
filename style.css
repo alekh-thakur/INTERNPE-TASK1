@@ -1,0 +1,82 @@
+body{
+    background-color: #bdd7f1;
+    
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    width: 250px;
+    border-radius: 5%;
+    padding: 22px 22px;
+    background-color: black;
+    color: white;
+   
+}
+#entry-box{
+    height: 40px;
+    width: 97%;
+    background-color: black;
+    border: none;
+    color: white;
+    font-size: 20px;
+    text-align: right;
+}
+.keys{
+    padding: 9px 28px;     
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    
+}
+
+.keys input{
+    height: 45px;
+    width: 45px;
+   font-size: 18px;
+     color: white;
+     border-radius: 50%;
+     border: none;
+     cursor: pointer;
+     
+    
+}
+.function-button{
+    background-color: #575656;
+    transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1),
+    background-color 0.4s ease;
+}
+.function-button:hover{
+    background-color:#353434 ;
+     transform: scale(1.05);
+}
+.numeric-button{
+    background-color: #312525;
+    transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1),
+    background-color 0.4s ease;
+}
+.numeric-button:hover{
+    background-color:#353434 ;
+     transform: scale(1.05);
+}
+
+
+.operation-button{
+    background-color: orange;
+    transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1),
+    background-color 0.4s ease;
+}
+
+.operation-button:hover{
+    background-color:orange;
+    color: black;
+     transform: scale(1.05);
+
+}
